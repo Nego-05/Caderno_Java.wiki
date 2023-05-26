@@ -7,6 +7,7 @@
       }
 
 # 2 - Variáveis Java
+https://github.com/Nego-05/Caderno_Java/blob/main/Main.java
 
 # 3 - Kotlin
 https://github.com/Nego-05/Caderno_Java/blob/main/main.kt
