@@ -5,3 +5,8 @@
           System.out.println("Olá Mundo");
         }
       }
+
+# 2 - Variáveis Java
+
+# 3 - Kotlin
+https://github.com/Nego-05/Caderno_Java/blob/main/main.kt
