@@ -11,3 +11,7 @@ https://github.com/Nego-05/Caderno_Java/blob/main/Main.java
 
 # 3 - Kotlin
 https://github.com/Nego-05/Caderno_Java/blob/main/main.kt
+
+# 4 - Operadores matemáticos Kotlin
+
+# 5 - Condição if else kotlin
