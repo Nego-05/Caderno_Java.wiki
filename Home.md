@@ -13,7 +13,7 @@ https://github.com/Nego-05/Caderno_Java/blob/main/Main.java
 https://github.com/Nego-05/Caderno_Java/blob/main/main.kt
 
 # 4 - Operadores matemáticos Kotlin
-
+https://github.com/Nego-05/Caderno_Java/blob/main/opmatematicos.kt
 
 # 5 - Condição if else kotlin
 https://github.com/Nego-05/Caderno_Java/blob/main/condi%C3%A7%C3%A3o.kt
