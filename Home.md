@@ -22,6 +22,7 @@ https://github.com/Nego-05/Caderno_Java/blob/main/condi%C3%A7%C3%A3o.kt
 https://github.com/Nego-05/Caderno_Java/blob/main/classekt.java
 
 # 7 - Aulas em Java
+https://github.com/Nego-05/Caderno_Java/blob/main/classej.java
 
 # 8 - Métodos Java 
 https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
