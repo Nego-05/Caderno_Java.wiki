@@ -26,3 +26,6 @@ https://github.com/Nego-05/Caderno_Java/blob/main/classej.java
 
 # 8 - Métodos Java 
 https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
+
+# 9 - Variáveis ​​booleanas kotlin
+https://github.com/Nego-05/Caderno_Java/blob/main/variaveisbooleana.kt
