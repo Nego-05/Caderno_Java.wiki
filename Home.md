@@ -18,5 +18,10 @@ https://github.com/Nego-05/Caderno_Java/blob/main/opmatematicos.kt
 # 5 - Condição if else kotlin
 https://github.com/Nego-05/Caderno_Java/blob/main/condi%C3%A7%C3%A3o.kt
 
+# 6 - Aulas em Kotlin
+https://github.com/Nego-05/Caderno_Java/blob/main/classekt.java
+
+# 7 - Aulas em Java
+
 # 8 - Métodos Java 
 https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
