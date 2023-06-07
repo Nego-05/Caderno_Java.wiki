@@ -29,3 +29,6 @@ https://github.com/Nego-05/Caderno_Java/blob/main/MetodosJava.java
 
 # 9 - Variáveis ​​booleanas kotlin
 https://github.com/Nego-05/Caderno_Java/blob/main/variaveisbooleana.kt
+
+# 10 - Funções Kotlin
+https://github.com/Nego-05/Caderno_Java/blob/main/funcoeskotlin.kt
