@@ -32,3 +32,6 @@ https://github.com/Nego-05/Caderno_Java/blob/main/variaveisbooleana.kt
 
 # 10 - Funções Kotlin
 https://github.com/Nego-05/Caderno_Java/blob/main/funcoeskotlin.kt
+
+# 11 - Funções Kotlin (passando parâmetros e retornando)
+https://github.com/Nego-05/Caderno_Java/blob/main/funcoes3k.kt
